@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminar Mascota</title>
+</head>
+<body>
+    <p><a href="eje-LRR-05.html">Cancelar</a></p>
+    <h2>Eliminar Mascota</h2>
+    <table border="1" style="border-collapse: collapse;">
+        <tr>
+            <th>Campo</th>
+            <th>Dato</th>
+        </tr>
+        <tr>
+            <td><label for="nombre">Nombre:</label></td>
+            <td><input type="text" id="nombre" name="nombre" value="Max" readonly></td>
+        </tr>
+        <tr>
+            <td><label for="raza">Raza:</label></td>
+            <td><input type="text" id="raza" name="raza" value="Gran Perro" readonly></td>
+        </tr>
+        <tr>
+            <td><label for="edad">Edad:</label></td>
+            <td><input type="number" id="edad" name="edad" value="3" readonly></td>
+        </tr>
+        <tr>
+            <td><label for="observaciones">Observaciones:</label></td>
+            <td><textarea id="observaciones" name="observaciones" readonly>Muy peligroso.</textarea></td>
+        </tr>
+    </table>
+
+    <br>
+    <input type="button" value="Eliminar" onclick="alert('Mascota eliminada')">
+</body>
+</html>
